@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Interfaz Grafica1</string>
+
+    <string-array name="Laboratorios">
+        <item>lab-1</item>
+        <item>lab-2</item>
+        <item>lab-3</item>
+        <item>lab-4</item>
+        <item>Otros</item>
+
+    </string-array>
+    <string-array name="ciudades">
+        <item>Popayan</item>
+        <item>Medellin</item>
+        <item>Cali</item>
+        <item>Pereira</item>
+        <item>Pasto</item>
+    </string-array>
+
+</resources>
